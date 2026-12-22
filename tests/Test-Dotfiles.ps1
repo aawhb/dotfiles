@@ -66,6 +66,7 @@ foreach ($required in @(
     'nanazip',
     'nvm-node-lts',
     'herdr',
+    't3code',
     'github-cli',
     'bitwarden-cli',
     'tailscale'
@@ -108,6 +109,7 @@ foreach ($required in @(
     "'Microsoft.AzureCLI'",
     "'CoreyButler.NVMforWindows'",
     "'Herdr.Herdr.Preview'",
+    "'T3Tools.T3Code'",
     "'GitHub.cli'",
     "'Bitwarden.CLI'",
     "'Tailscale.Tailscale'",

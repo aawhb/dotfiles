@@ -88,9 +88,9 @@ this repository. The remaining Windows
 choices include Oh My Posh, Atuin, zoxide, just, fzf, VS Code, Codex CLI,
 Obsidian, Notepad++, LM Studio, K-Lite Codec Pack Mega, Windhawk, PowerToys,
 Zoom, Teams, NanaZip, uv, Azure CLI, NVM for Windows with Node.js LTS, Herdr,
-GitHub CLI, Bitwarden CLI, and Tailscale. Linux defaults to the five shell tools
-ble.sh, Atuin, Oh My Posh, zoxide, and just. Herdr, Bitwarden CLI, and Tailscale
-are additional opt-in choices. Re-run `chezmoi init --prompt` to change
+T3 Code, GitHub CLI, Bitwarden CLI, and Tailscale. Linux defaults to the five
+shell tools ble.sh, Atuin, Oh My Posh, zoxide, and just. Herdr, Bitwarden CLI,
+and Tailscale are additional opt-in choices. Re-run `chezmoi init --prompt` to change
 selections. Deselecting a tool prevents future install attempts but does not
 uninstall it.
 
@@ -118,6 +118,9 @@ winget upgrade --id Herdr.Herdr.Preview --exact --source winget
 
 Do not run `herdr update` for the Winget installation. That command is for
 Herdr's direct installer and creates a separate standalone installation.
+
+T3 Code installs only the Windows desktop app. On Linux, use its official
+installer, which also updates it. Pairing machines and signing in stay manual.
 
 Bitwarden CLI installs only its generic client when selected. The optional
 standalone Tailscale bootstrap installs only its generic client and does not
