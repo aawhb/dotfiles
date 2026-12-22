@@ -85,6 +85,10 @@ function Get-WindowsToolDefinitions {
             Label = 'Herdr'; Id = 'Herdr.Herdr.Preview'; Command = 'herdr'
             Arguments = @('--version'); Prefix = 'Herdr.Herdr.Preview_'
         }
+        't3code' = @{
+            Label = 'T3 Code'; Id = 'T3Tools.T3Code'; Command = ''
+            Arguments = @(); Prefix = 'T3Tools.T3Code_'
+        }
         'github-cli' = @{
             Label = 'GitHub CLI'; Id = 'GitHub.cli'; Command = 'gh'
             Arguments = @('--version'); Prefix = 'GitHub.cli_'
